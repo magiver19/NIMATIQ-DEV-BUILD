@@ -1,0 +1,6 @@
+{
+  "name": "Nimatiq Build",
+  "description": "Plataforma profissional Android para terminal Linux real, gerenciamento de projetos, compilação Gradle, assinatura de APKs, GitHub Actions e diagnóstico por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
